@@ -3,21 +3,21 @@
     "id": "panzani",
     "nome": "Pallone N. Panzani",
     "indirizzo": "Via Firenze, Ladispoli",
-    "lat": 41.953094,
-    "lon": 12.0725944,
+    "lat": 41.9535886,
+    "lon": 12.0708697,
     "logo": "https://app.fipavonline.it/img/loghi_societa/120600115/logo.jpg?v=1537255910",
     "ricerca": "PANZANI",
-    "googleMapsUrl": "https://maps.app.goo.gl/MiwaLfXithB68BAp8"
+    "googleMapsUrl": "https://www.google.com/maps/place/PalaPanzani+-+pallone+comunale+%22Nino+Panzani%22/@41.9535886,12.0708697,17z/data=!4m6!3m5!1s0x1328ab2ac1de07bd:0x31fda7cc6be47a30!8m2!3d41.9535886!4d12.0708697!16s%2Fg%2F11c58pbykp?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D"
   },
   {
     "id": "domizia",
     "nome": "Palestra IIS Domizia Lucilla",
     "indirizzo": "Via Cesare Lombroso 33, Roma",
-    "lat": 41.9397637,
-    "lon": 12.4202138,
+    "lat": 41.9355278,
+    "lon": 12.4174167,
     "logo": "https://app.fipavonline.it/img/loghi_societa/120600699/logo.png?v=1564658128",
     "ricerca": "DOMIZIA LUCILLA",
-    "googleMapsUrl": "https://maps.app.goo.gl/sQHhab6sPxTWcjXs5"
+    "googleMapsUrl": "https://www.google.com/maps/place/41%C2%B056'07.9%22N+12%C2%B025'02.7%22E/@41.9355278,12.4167722,19z/data=!3m1!4b1!4m4!3m3!8m2!3d41.9355278!4d12.4174167!18m1!1e1?entry=tts&g_ep=EgoyMDI2MTIxNS4wIOC7DCoASAFQAw%3D%3D&skid=253bee6a-ad30-4fc9-8351-84b1d7ba6621"
   },
   {
     "id": "baffi",
@@ -27,7 +27,7 @@
     "lon": 12.2366389,
     "logo": "https://app.fipavonline.it/img/loghi_societa/120600795/logo.jpg?v=1669807855",
     "ricerca": "PAOLO BAFFI",
-    "googleMapsUrl": "https://maps.app.goo.gl/qBrwJv8281PpfpBb6"
+    "googleMapsUrl": "https://www.google.com/maps/search/41.757679,+12.236510/data=!18m1!1e1?entry=tts&g_ep=EgoyMDI2MTIxNS4wIPu8ASoASAFQAw%3D%3D&skid=e0f62893-06ea-423e-ae33-4dcfe06a85ae"
   },
   {
     "id": "cervi",
